@@ -1,0 +1,5 @@
+{
+  "TKT-1001": {"status": "diproses", "kategori": "wifi_jaringan", "catatan": "Menunggu pengecekan Tim Jaringan"},
+  "TKT-1002": {"status": "selesai", "kategori": "akun_password", "catatan": "Kata sandi telah direset"},
+  "TKT-1003": {"status": "menunggu", "kategori": "perangkat_keras", "catatan": "Belum ditugaskan ke teknisi"}
+}
