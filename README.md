@@ -2,8 +2,7 @@
 
 Asisten yang mengklasifikasikan tiket helpdesk TI kampus, menjawab dari basis pengetahuan (KB) dengan sitasi, memeriksa status tiket lewat alat, dan selalu meneruskan kasus berisiko ke staf manusia. **Seluruh data bersifat sintetis.**
 
-> Kasus ini adalah contoh awal. Ganti dengan kasus yang telah disetujui dosen (Tahap Nol) bila berbeda, lalu sesuaikan `docs/` dan `data/`.
-
+> Kasus ini adalah contoh awal.
 ## Teknik lanjutan yang dipakai
 | Teknik | Kebutuhan | Bila dihapus |
 |---|---|---|
